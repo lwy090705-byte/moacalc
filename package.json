@@ -1,0 +1,23 @@
+{
+  "name": "moacalc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "모아계산 (MOACALC) — 부동산·정부지원금·생활금융 계산기 통합 웹툴",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "5.9.3"
+  }
+}
