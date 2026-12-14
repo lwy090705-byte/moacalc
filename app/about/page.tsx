@@ -26,7 +26,7 @@ export default function AboutPage() {
           }
           meta={
             <>
-              <span className="badge">계산기 {CALCS.length}종</span>
+              <span className="badge">계산기·가이드 {CALCS.length}종</span>
               <span>기준일 {SITE.updated}</span>
               <span>{SITE.email}</span>
             </>
