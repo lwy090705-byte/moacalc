@@ -5,7 +5,7 @@ export const SITE = {
   tagline: "부동산 · 정부지원금 · 생활금융 계산기를 한곳에",
   description:
     "임대수익률·대출이자·DSR·청약가점·중개수수료·취득세부터 연봉 실수령액·퇴직금·예적금 이자·부가세까지, 30초면 끝나는 무료 계산기 10종과 정부지원금 30종 정리.",
-  email: "lwy2016@naver.com",
+  email: "lwy090705@gmail.com",
   adsenseClient: "ca-pub-3800755907918334",
   adsenseScript:
     "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3800755907918334",
