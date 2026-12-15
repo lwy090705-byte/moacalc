@@ -8,7 +8,7 @@ import { SITE } from "@/lib/site";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "모아계산 — 부동산·지원금·생활금융 계산기 10종",
+    default: "모아계산 — 부동산·지원금·생활금융 계산기·가이드 12종",
     template: "%s | 모아계산",
   },
   description: SITE.description,
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     locale: "ko_KR",
     url: SITE.url,
     siteName: SITE.name,
-    title: "모아계산 — 부동산·지원금·생활금융 계산기 10종",
+    title: "모아계산 — 부동산·지원금·생활금융 계산기·가이드 12종",
     description: SITE.description,
     images: [
       {
