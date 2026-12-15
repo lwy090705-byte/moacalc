@@ -6,7 +6,7 @@ import { GroupCards, CalcGrid, Faq, JsonLd, faqJsonLd } from "@/components/ui";
 export const metadata: Metadata = {
   title: "모아계산 — 부동산·지원금·생활금융 계산기·가이드 12종 무료",
   description:
-    "임대수익률·대출이자·DSR·청약가점·중개수수료·취득세·연봉 실수령액·퇴직금·예적금 이자·부가세까지. 회원가입 없이 30초면 끝나는 무료 계산기와 정부지원금 30종 정리를 한곳에서.",
+    "임대수익률·대출이자·DSR·청약가점·중개수수료·취득세·연봉 실수령액·퇴직금·예적금 이자·부가세까지. 회원가입 없이 30초면 끝나는 무료 계산기와 지원·환급 제도 30종(지원 19 + 환급 11) 정리를 한곳에서.",
   alternates: { canonical: "/" },
 };
 
@@ -90,7 +90,7 @@ export default function HomePage() {
             </div>
             <div className="stat">
               <b>30종</b>
-              <span>정부지원금 정리</span>
+              <span>지원 19 · 환급 11</span>
             </div>
             <div className="stat">
               <b>0원</b>
